@@ -18,7 +18,7 @@ While setting this up I also found that the `.gitignore` lines for `.env` and `.
 
 ## Verification
 
-- `/memory`: TODO — confirm CLAUDE.md is listed as loaded.
-- `/permissions`: TODO — confirm the allow / ask / deny rules above are listed.
+- `/memory` in a fresh session in the project folder: `CLAUDE.md` is listed as loaded project memory.
+- `/permissions`: the allow (`npm test`, `npm run lint`), ask (`git push`) and deny (`.env`, force-push) rules from `.claude/settings.json` are all listed.
 - Asked a fresh session "How do I run the tests here?" without any other context. It answered "Run `npm test`, which uses Node's built-in test runner (`node --test`)" and said it got this from the Commands section of `CLAUDE.md`.
 - Claude Code ignores the `allow` rules in `.claude/settings.json` until the folder has been trusted. The first non-interactive run warned "Ignoring 2 permissions.allow entries", so the trust prompt has to be accepted in an interactive session before the allow rules take effect.
